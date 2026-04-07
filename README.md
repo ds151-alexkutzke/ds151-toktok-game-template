@@ -14,7 +14,7 @@ Prof. Alexander Robert Kutzke
 
 Utilize o projeto já existente nesse repositório e implemente a seguinte aplicação:
 
-![TokTok Game](images/game.gif){width=200px} 
+<img src="images/game.gif" width="200px" alt="Exemplo de funcionamento do App" />
 
 A aplicação consiste em um jogo no qual o usuário deve tocar o máximo de vezes, durante um período determinado de tempo, em um ícone, em movimento, na tela. 
 
@@ -22,10 +22,10 @@ Sempre ao final de uma partida (15 segundos) a pontuação do usuário deve apre
 
 ## Layout
 
-![Tela Inicial](images/home1.png){width=200px} 
-![Tela de Jogo](images/jogo1.png){width=200px} 
-![Tela de Jogo](images/jogo2.png){width=200px} 
-![Tela de Resultado](images/resultado.png){width=200px} 
+<img src="images/home1.png" width="200px" alt="Exemplo de funcionamento do App" />
+<img src="images/jogo1.png" width="200px" alt="Exemplo de funcionamento do App" />
+<img src="images/jogo2.png" width="200px" alt="Exemplo de funcionamento do App" />
+<img src="images/resultado.png" width="200px" alt="Exemplo de funcionamento do App" />
 
 ## Detalhes de funcionamento
 
